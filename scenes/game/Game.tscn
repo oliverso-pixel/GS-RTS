@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://m1275vqkwgg8"]
+
+[ext_resource type="Script" uid="uid://dol77ixfmeiig" path="res://scripts/game/StarSystem.gd" id="1_m44fu"]
+[ext_resource type="Script" uid="uid://wmdv1bb0eapl" path="res://scripts/game/Game.gd" id="1_vrspl"]
+[ext_resource type="Script" uid="uid://dc3m6b7trvq8e" path="res://scripts/game/GameHUD.gd" id="2_vrspl"]
+
+[node name="Game" type="Node2D" unique_id=205394532]
+script = ExtResource("1_vrspl")
+
+[node name="StarSystem" type="Node2D" parent="." unique_id=1814074146]
+script = ExtResource("1_m44fu")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=671672455]
+
+[node name="UILayer" type="CanvasLayer" parent="." unique_id=1688584579]
+layer = 10
+
+[node name="HUD" type="Control" parent="UILayer" unique_id=19000784]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_vrspl")

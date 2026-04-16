@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://bfhalfxr0syyv"]
+
+[ext_resource type="Script" uid="uid://b27uls56xoxml" path="res://scripts/menus/Settings.gd" id="1_dpcdt"]
+
+[node name="Settings" type="Control" unique_id=829009679]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_dpcdt")
+
+[node name="Background" type="ColorRect" parent="." unique_id=868083354]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1375696005]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 60
+theme_override_constants/margin_top = 60
+theme_override_constants/margin_right = 60
+theme_override_constants/margin_bottom = 60
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1884896905]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=991278996]
+layout_mode = 2
+
+[node name="Separator" type="HSeparator" parent="MarginContainer/VBoxContainer" unique_id=584029121]
+layout_mode = 2
+
+[node name="SectionLabel" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1043581452]
+layout_mode = 2
+
+[node name="MasterRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=414307751]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="MasterLabel" type="Label" parent="MarginContainer/VBoxContainer/MasterRow" unique_id=263608510]
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="MasterSlider" type="HSlider" parent="MarginContainer/VBoxContainer/MasterRow" unique_id=1929360197]
+custom_minimum_size = Vector2(220, 30)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MasterValueLabel" type="Label" parent="MarginContainer/VBoxContainer/MasterRow" unique_id=85455554]
+custom_minimum_size = Vector2(130, 0)
+layout_mode = 2
+vertical_alignment = 1
+
+[node name="MusicRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=954135758]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="MusicLabel" type="Label" parent="MarginContainer/VBoxContainer/MusicRow" unique_id=1816351127]
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="MusicSlider" type="HSlider" parent="MarginContainer/VBoxContainer/MusicRow" unique_id=2139263821]
+custom_minimum_size = Vector2(220, 30)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MusicValueLabel" type="Label" parent="MarginContainer/VBoxContainer/MusicRow" unique_id=1142366664]
+custom_minimum_size = Vector2(130, 0)
+layout_mode = 2
+vertical_alignment = 1
+
+[node name="SFXRow" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=480497969]
+layout_mode = 2
+theme_override_constants/separation = 15
+
+[node name="SFXLabel" type="Label" parent="MarginContainer/VBoxContainer/SFXRow" unique_id=2018985495]
+custom_minimum_size = Vector2(55, 0)
+layout_mode = 2
+horizontal_alignment = 2
+
+[node name="SFXSlider" type="HSlider" parent="MarginContainer/VBoxContainer/SFXRow" unique_id=136039213]
+custom_minimum_size = Vector2(220, 30)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SFXValueLabel" type="Label" parent="MarginContainer/VBoxContainer/SFXRow" unique_id=1956060269]
+custom_minimum_size = Vector2(130, 0)
+layout_mode = 2
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="MarginContainer/VBoxContainer" unique_id=28825266]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+
+[node name="BtnBack" type="Button" parent="MarginContainer/VBoxContainer" unique_id=740569880]
+custom_minimum_size = Vector2(160, 55)
+layout_mode = 2
